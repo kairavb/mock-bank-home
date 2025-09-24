@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="">
+<title>Homepage</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-HwwvtgBNo3bZJJLYd8oVXjrBZt8cqVSpeBNS5n7C8IVInixGAoxmnlMuBnhbgrkm" crossorigin="anonymous"></script>
+<meta name="theme-color" content="#7952b3">
+</head>
+<body><head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="" />
+<title>Homepage</title>
+
+<link rel="stylesheet" href="public/homepage.css">
+
+<!-- Tailwind CSS CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- Keep Bootstrap JS for modal functionality -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-HwwvtgBNo3bZJJLYd8oVXjrBZt8cqVSpeBNS5n7C8IVInixGAoxmnlMuBnhbgrkm" crossorigin="anonymous"></script>
+
+<meta name="theme-color" content="#7952b3" />
+</head>
+<body>
+
+<header>
+  <nav class="bg-gray-900 fixed top-0 w-full z-50 shadow">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <!-- Logo -->
+        <div class="flex-shrink-0">
+          <a href="/" class="text-white font-extrabold text-xl hover:text-indigo-400 transition">Mock<span class="text-indigo-400">Bank</span></a>
+        </div>
+
+        <!-- Hamburger menu (mobile) -->
+        <div class="flex md:hidden">
+          <button id="mobile-menu-button" type="button" class="text-gray-300 hover:text-white focus:outline-none focus:text-white" aria-controls="mobile-menu" aria-expanded="false">
+            <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Menu & GitHub link -->
+        <div class="hidden md:flex md:items-center md:space-x-6">
+          <!-- Add other nav items here if needed -->
+          <a href="https://github.com/kairavb/payment_system_variak" target="_blank" rel="noopener noreferrer" class="flex items-center text-gray-300 hover:text-white transition">
+            <svg class="w-6 h-6 mr-1 fill-current text-gray-300 hover:text-indigo-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.865 8.166 6.839 9.489.5.09.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.603-3.369-1.343-3.369-1.343-.454-1.153-1.11-1.46-1.11-1.46-.908-.62.069-.608.069-.608 1.004.07 1.532 1.03 1.532 1.03.892 1.528 2.341 1.087 2.91.832.091-.647.35-1.087.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.09.39-1.983 1.029-2.68-.103-.253-.446-1.272.098-2.65 0 0 .84-.269 2.75 1.026A9.564 9.564 0 0112 6.845c.85.004 1.705.115 2.504.338 1.91-1.295 2.748-1.026 2.748-1.026.546 1.378.202 2.397.1 2.65.64.697 1.028 1.59 1.028 2.68 0 3.842-2.338 4.687-4.566 4.935.36.31.68.924.68 1.863 0 1.346-.013 2.432-.013 2.764 0 .269.18.58.688.482A10.012 10.012 0 0022 12c0-5.52-4.48-10-10-10z"/>
+            </svg>
+            GitHub
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div class="md:hidden hidden" id="mobile-menu">
+      <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 border-t border-gray-700">
+        <!-- Mobile GitHub link -->
+        <a href="https://github.com/kairavb/payment_system_variak" target="_blank" rel="noopener noreferrer" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-gray-700 transition flex items-center">
+          <svg class="w-6 h-6 mr-1 fill-current text-gray-300 hover:text-indigo-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.865 8.166 6.839 9.489.5.09.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.603-3.369-1.343-3.369-1.343-.454-1.153-1.11-1.46-1.11-1.46-.908-.62.069-.608.069-.608 1.004.07 1.532 1.03 1.532 1.03.892 1.528 2.341 1.087 2.91.832.091-.647.35-1.087.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.09.39-1.983 1.029-2.68-.103-.253-.446-1.272.098-2.65 0 0 .84-.269 2.75 1.026A9.564 9.564 0 0112 6.845c.85.004 1.705.115 2.504.338 1.91-1.295 2.748-1.026 2.748-1.026.546 1.378.202 2.397.1 2.65.64.697 1.028 1.59 1.028 2.68 0 3.842-2.338 4.687-4.566 4.935.36.31.68.924.68 1.863 0 1.346-.013 2.432-.013 2.764 0 .269.18.58.688.482A10.012 10.012 0 0022 12c0-5.52-4.48-10-10-10z"/>
+          </svg>
+          GitHub
+        </a>
+      </div>
+    </div>
+  </nav>
+</header>
+<main>
+
+  <div id="myCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="0" class="" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button>
+      <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="2" aria-label="Slide 3" class=""></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item" style="background-color: rgba(0, 0, 0, 0.55);">
+          <div class="col-lg">
+            <img src="/public/item 1.png" alt="" style="max-width: 100%; min-height: 489px;">
+          </div>
+          <div class="container">
+            <div class="carousel-caption ">
+              <div style="background-color: rgba(0, 0, 0, 0.25); border-radius: 10px;">
+                <h1>Meet Our team.</h1>
+                <p>Absolute best motivation provided to each other</p>
+              </div>
+            </div>
+        </div>
+      </div>
+      <div class="carousel-item active" style="background-color: rgba(0, 0, 0, 0.45);">
+        <div class="col-lg">
+          <img src="/public/item 2.png" alt="">
+        </div>
+        <div class="container">
+          <div class="carousel-caption">
+            <div style="background-color: rgba(0, 0, 0, 0.25); border-radius: 10px;">
+              <h1>The Payment gateway project</h1>
+              <p>Welcome to The Payment gateway project where the heart and soul were poured</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-item" style="background-color: rgba(0, 0, 0, 0.45);">
+        <div class="col-lg">
+          <img src="/public/item 3.png" alt="" style="width: 100%;">
+        </div>
+        <div class="container">
+          <div class="carousel-caption">
+            <div style="background-color: rgba(0, 0, 0, 0.25); border-radius: 10px;">
+              <h1>The end game</h1>
+              <p>to Explore and enhance ourselves with the power of full stack dev</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#myCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+  <div class="container marketing">
+    <div class="row">
+      <div class="col-lg-4">
+        <img src="/public/problem.png" style="border-radius: 50%;">
+        <h2>The Problem Statement.</h2>
+        <button class="btn btn-secondary" onclick="showModal()" >View details »</button>
+      </div>
+      <div class="col-lg-4">
+        <img src="/public/provide.png" style="border-radius: 50%;">
+        <h2>What we provide.</h2>
+        <button class="btn btn-secondary" onclick="showModal()">View details »</button>
+      </div>
+      <div class="col-lg-4">
+        <img src="/public/work.png" style="border-radius: 50%;">
+        <h2>The way we work.</h2>
+        <button class="btn btn-secondary" onclick="showModal()">View details »</button>
+      </div>
+    </div>
+    <hr class="featurette-divider">
+    <div class="row">
+      <div class="col-lg-3"></div>
+      <div class="col-lg-3"><p align="center"><a href="/signup" class="fcc-btn" onclick="showModal(event)">Signup</a></p></div>
+      <div class="col-lg-3"><p align="center"><a href="/dashboard" class="fcc-btn" onclick="showModal(event)">Dashboard</a></p></div>
+      <div class="col-lg-3"></div>
+    </div>
+    <hr class="featurette-divider" id="info1">
+    <div class="row featurette" >
+      <div class="col-md-7">
+        <h2 class="featurette-heading"><span class="text-muted">The Problem Statement.</span></h2>
+        <p class="lead">An e-commerce platform seeks to integrate a reliable and secure payment gateway to facilitate seamless and secure online transactions for its customers. The current checkout process lacks payment processing capabilities, and the platform needs a robust solution that ensures timely payment approvals and appropriate notifications to customers.
+        </p>
+      </div>
+      <div class="col-md-5">
+        <img src="/public/payment-gateway-vector-36523044.png" alt="">
+      </div>
+    </div>
+
+    <hr class="featurette-divider"id="info2">
+
+    <div class="row featurette" >
+      <div class="col-md-7 order-md-2">
+        <h2 class="featurette-heading"><span class="text-muted">what we provide.</span></h2>
+        <p class="lead">The proposed solution ensures a secure and efficient payment processing system while maintaining a clear and responsive customer experience. It addresses the e-commerce platform's need for reliable payment handling, secure data storage, and timely customer communication.
+        </p>
+      </div>
+      <div class="col-md-5 order-md-1">
+        <img src="/public/payment.png" alt="">
+
+      </div>
+    </div>
+
+    <hr class="featurette-divider" id="info3">
+
+    <div class="row featurette" >
+      <div class="col-md-7">
+        <h2 class="featurette-heading">The way we work.</h2>
+        <p class="lead">And yes, this is the last block of representative placeholder content. Again, not really intended to be actually read, simply here to give you a better view of what this would look like with some actual content. Your content.</p>
+      </div>
+      <div class="col-md-5">
+        <img src="/public/Picture1.png" alt="">
+
+      </div>
+    </div>
+
+    <hr class="featurette-divider">
+  </div>
+  <footer class="container">
+    <p align="center"><a href="/dashboard_admin" class="fcc-btn" onclick="showModal(event)">Dashboard (Admin Only)</a></p>
+    <p class="float-end"><a href="#" class="fcc-btn" onclick="scrollToTop(event)">Back to top</a></p>
+    <br>
+  </footer>
+</main>
+
+<!-- Modal -->
+<div class="modal fade" id="backendModal" tabindex="-1" aria-labelledby="backendModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content border-primary">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="backendModalLabel">Notice</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        Backend removed due to hostings costs. Please refer to the GitHub repository for the complete code and setup instructions.
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Okay</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Show the bootstrap modal when called
+  function showModal(event) {
+    if(event) event.preventDefault();
+    var modal = new bootstrap.Modal(document.getElementById('backendModal'));
+    modal.show();
+  }
+  // Smooth scroll to top for the back to top link
+  function scrollToTop(event) {
+    event.preventDefault();
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+</script>
+</body></html>
